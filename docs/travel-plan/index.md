@@ -3,20 +3,20 @@ This travel plan is a recap of the entire 12-month working holiday trip. It regr
 A [PDF file](./assets/whv-travel-plan.pdf) that compiles the full travel plan contents for the visa request is also available.
 ## Chapters
 
-| Title                                                                       | From       | To         | Regions                   |
-| --------------------------------------------------------------------------- | ---------- | ---------- | ------------------------- |
-| [[chapter-01-birth-of-a-wish\|Birth of [A] Wish]]                           | 2027-10-18 | 2027-12-15 | Tokyo                     |
-| [[chapter-02-blu-bird\|[B]lu-bird]]                                         | 2027-12-15 | 2027-01-08 | Tohoku, Sapporo, Hokkaido |
-| [[chapter-03-song-of-the-ancients\|Song of the An[C]ients]]                 | 2027-01-08 | 2027-02-12 | Kyoto, Osaka              |
-| [[chapter-04-this-dream\|This [D]ream]]                                     | 2027-02-12 | 2027-04-08 | Fukuoka, Kyushu           |
-| [[chapter-05-dance-of-the-evanescent\|Dance of the [E]vanescent]]           | 2027-04-08 | 2027-04-22 | Okinawa                   |
-| [[chapter-06-a-beautiful-song\|A Beauti[F]ul Song]]                         | 2027-04-22 | 2027-05-07 | Hiroshima                 |
-| [[chapter-07-gods-bound-by-rules\|[G]ods Bound By Rules]]                   | 2027-05-07 | 2027-06-18 | Osaka                     |
-| [[chapter-08-a-mountain-too-high\|A mountain too [H]igh]]                   | 2027-06-18 | 2027-07-08 | Fujinomiya                |
-| [[docs/travel-plan/chapters/chapter-09-treasured-times\|Treasured T[I]mes]] | 2027-07-08 |            | Tokyo                     |
-| [[chapter-10-bad-judgement\|Bad [J]udgement]]                               |            | 2027-08-27 | Kanazawa, Nagoya, Osaka   |
-| [[chapter-11-forest-kingdom\|Forest [K]ingdom]]                             | 2027-08-27 | 2027-09-30 | Shikoku                   |
-| [[chapter-12-shadowlord\|Shadow[L]ord]]                                     | 2027-09-30 | 2027-10-19 |                           |
+| Title                                                                      | From       | To         | Regions                   |
+| -------------------------------------------------------------------------- | ---------- | ---------- | ------------------------- |
+| [Birth of [A] Wish](./chapters/chapter-01-birth-of-a-wish)                 | 2027-10-18 | 2027-12-15 | Tokyo                     |
+| [[B]lu-bird](./chapters/chapter-02-blu-bird)                               | 2027-12-15 | 2027-01-08 | Tohoku, Sapporo, Hokkaido |
+| [Song of the An[C]ients](./chapters/chapter-03-song-of-the-ancients)       | 2027-01-08 | 2027-02-12 | Kyoto, Osaka              |
+| [This [D]ream](./chapters/chapter-04-this-dream)                           | 2027-02-12 | 2027-04-08 | Fukuoka, Kyushu           |
+| [Dance of the [E]vanescent](./chapters/chapter-05-dance-of-the-evanescent) | 2027-04-08 | 2027-04-22 | Okinawa                   |
+| [A Beauti[F]ul Song](./chapters/chapter-06-a-beautiful-song)               | 2027-04-22 | 2027-05-07 | Hiroshima                 |
+| [[G]ods Bound By Rules](./chapters/chapter-07-gods-bound-by-rules)         | 2027-05-07 | 2027-06-18 | Osaka                     |
+| [A mountain too [H]igh](./chapters/chapter-08-a-mountain-too-high)         | 2027-06-18 | 2027-07-08 | Fujinomiya                |
+| [Treasured T[I]mes](./chapters/chapter-09-treasured-times)                 | 2027-07-08 |            | Tokyo                     |
+| [Bad [J]udgement](./chapters/chapter-10-bad-judgement)                     |            | 2027-08-27 | Kanazawa, Nagoya, Osaka   |
+| [Forest [K]ingdom](./chapters/chapter-11-forest-kingdom)                   | 2027-08-27 | 2027-09-30 | Shikoku                   |
+| [Shadow[L]ord](./chapters/chapter-12-shadowlord)                           | 2027-09-30 | 2027-10-19 |                           |
 
 ## Budget Allowance
 ### Income
