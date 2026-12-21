@@ -1,4 +1,4 @@
-# Birth of \[A] Wish - 東京
+# 01. Birth of \[A] Wish - 東京
 The first chapter of the trip aims at settling down into life in Japan. Adapting to the new day-to-day life in Tokyo, clearing all administrative duties, and getting used to a work-life balance with the 8 hour difference with Strasbourg.
 ## Duration
 From **October 20** to **December 15**.

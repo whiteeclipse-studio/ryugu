@@ -1,4 +1,4 @@
-# Shadow\[L]ord - TBD
+# 12. Shadow\[L]ord - TBD
 ## Duration
 From **September 30** to **October 19**.
 ## Expected Stay
