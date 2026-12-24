@@ -1,3 +1,7 @@
+---
+next: ./chapter-02-blu-bird.md
+parent: ../index.md
+---
 # 01. Birth of \[A] Wish - 東京
 The first chapter of the trip aims at settling down into life in Japan. Adapting to the new day-to-day life in Tokyo, clearing all administrative duties, and getting used to a work-life balance with the 8 hour difference with Strasbourg.
 ## Duration
@@ -30,8 +34,9 @@ The train from Strasbourg to Frankfurt will cost €28 (Rail & Fly ticket) + the
 #### Flight from Frankfurt to Tokyo
 The flight ticket from Frankfurt to Tokyo has already been bought for a total cost of €1171.47.
 #### Narita to Ueno
-The Keisei *Sky Access* train costs ¥1,480.
+The Keisei *SkyLiner* direct train from Narita airport to Ueno station costs ¥2,740.
 #### Daily trips in Tokyo
+Daily trips in Tokyo are expected to be 
 ### Activities
 ### Recap
 | Expense Type    | Total Amount | Projected Monthly |
@@ -42,6 +47,7 @@ The Keisei *Sky Access* train costs ¥1,480.
 | Activities      | ***TBD***    | ***TBD***         |
 | Supplies        | ¥20,000      | ¥10,000           |
 | **Total**       | **¥485,000** | **¥275,000**      |
+
 *\*The plane ticket was excluded as it was already paid for at the time this document was redacted.*
 ## Open Questions
 ### Expected Stay

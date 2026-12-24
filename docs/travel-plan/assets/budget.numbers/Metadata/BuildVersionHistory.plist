@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<string>Template: Blank (dev/15.3)</string>
+	<string>M15.3-7050.0.24-2</string>
+	<string>G-r1530-15C101</string>
+	<string>G-r1530-15C102</string>
+	<string>G-r1530-1EB3269</string>
+	<string>G-r1540-15D119</string>
+	<string>G-r1540-15D120</string>
+	<string>M15.4-7051.0.79-2</string>
+	<string>G-r1540-15D120</string>
+	<string>G-r1600-16A106</string>
+	<string>M16.0-7052.0.68-2</string>
+</array>
+</plist>
