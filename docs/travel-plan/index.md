@@ -1,22 +1,22 @@
 # 龍宮 Travel Plan
 This travel plan is a recap of the entire 12-month working holiday trip. It regroups all the chapters in one place to give an overview of the entire trip.
-A [PDF file](./assets/whv-travel-plan.pdf) that compiles the full travel plan contents for the visa request is also available.
+A [PDF file](./assets/itinerary.pdf) that compiles the full travel plan contents for the visa request is also available.
 ## Chapters
 
-| Title                                                                      | From       | To         | Regions                   |
-| -------------------------------------------------------------------------- | ---------- | ---------- | ------------------------- |
-| [Birth of [A] Wish](./chapters/chapter-01-birth-of-a-wish)                 | 2027-10-18 | 2027-12-15 | Tōkyō                     |
-| [[B]lu-bird](./chapters/chapter-02-blu-bird)                               | 2027-12-15 | 2028-01-08 | Tōhoku, Sapporo, Hokkaidō |
-| [Song of the An[C]ients](./chapters/chapter-03-song-of-the-ancients)       | 2028-01-08 | 2028-02-12 | Kyōto                     |
-| [This [D]ream](./chapters/chapter-04-this-dream)                           | 2028-02-12 | 2028-04-12 | Fukuoka, Kyūshū           |
-| [Dance of the [E]vanescent](./chapters/chapter-05-dance-of-the-evanescent) | 2028-04-12 | 2028-04-22 | Okinawa                   |
-| [A Beauti[F]ul Song](./chapters/chapter-06-a-beautiful-song)               | 2028-04-22 | 2028-05-07 | Hiroshima, Okayama, Hyōgo |
-| [[G]ods Bound By Rules](./chapters/chapter-07-gods-bound-by-rules)         | 2028-05-07 | 2028-06-18 | Ōsaka                     |
-| [A mountain too [H]igh](./chapters/chapter-08-a-mountain-too-high)         | 2028-06-18 | 2028-07-08 | Fujinomiya                |
-| [Treasured T[I]mes](./chapters/chapter-09-treasured-times)                 | 2028-07-08 | 2028-08-06 | Tōkyō                     |
-| [Bad [J]udgement](./chapters/chapter-10-bad-judgement)                     | 2028-08-06 | 2028-08-27 | Kanazawa, Nagoya          |
-| [Forest [K]ingdom](./chapters/chapter-11-forest-kingdom)                   | 2028-08-27 | 2028-09-17 | Shikoku                   |
-| [Shadow[L]ord](./chapters/chapter-12-shadowlord)                           | 2028-09-17 | 2028-10-19 | ***TBD***                 |
+| Title                                                                         | From       | To         | Regions                   |
+| ----------------------------------------------------------------------------- | ---------- | ---------- | ------------------------- |
+| [Birth of [A] Wish](./chapters/chapter-01-birth-of-a-wish.md)                 | 2027-10-18 | 2027-12-15 | Tōkyō                     |
+| [[B]lu-bird](./chapters/chapter-02-blu-bird.md)                               | 2027-12-15 | 2028-01-08 | Tōhoku, Sapporo, Hokkaidō |
+| [Song of the An[C]ients](./chapters/chapter-03-song-of-the-ancients.md)       | 2028-01-08 | 2028-02-12 | Kyōto                     |
+| [This [D]ream](./chapters/chapter-04-this-dream.md)                           | 2028-02-12 | 2028-04-12 | Fukuoka, Kyūshū           |
+| [Dance of the [E]vanescent](./chapters/chapter-05-dance-of-the-evanescent.md) | 2028-04-12 | 2028-04-22 | Okinawa                   |
+| [A Beauti[F]ul Song](./chapters/chapter-06-a-beautiful-song.md)               | 2028-04-22 | 2028-05-07 | Hiroshima, Okayama, Hyōgo |
+| [[G]ods Bound By Rules](./chapters/chapter-07-gods-bound-by-rules.md)         | 2028-05-07 | 2028-06-18 | Ōsaka                     |
+| [A mountain too [H]igh](./chapters/chapter-08-a-mountain-too-high.md)         | 2028-06-18 | 2028-07-08 | Fujinomiya                |
+| [Treasured T[I]mes](./chapters/chapter-09-treasured-times.md)                 | 2028-07-08 | 2028-08-06 | Tōkyō                     |
+| [Bad [J]udgement](./chapters/chapter-10-bad-judgement.md)                     | 2028-08-06 | 2028-08-27 | Kanazawa, Nagoya          |
+| [Forest [K]ingdom](./chapters/chapter-11-forest-kingdom.md)                   | 2028-08-27 | 2028-09-17 | Shikoku                   |
+| [Shadow[L]ord](./chapters/chapter-12-shadowlord.md)                           | 2028-09-17 | 2028-10-19 | ***TBD***                 |
 
 ## Budget Allowance
 ### Income

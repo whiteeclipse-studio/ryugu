@@ -4,7 +4,7 @@ The name **龍宮** (Ryūgū, “Dragon Palace”) refers to the undersea palace
 ## Copyright and licence
 Copyright © 2026 Akane SHIMOKA. This document is released under the MIT License. See the root [LICENCE](https://whiteeclipse.dev/docs/ryugu/LICENCE.md) for the current scope and retained third-party notices.
 ## Structure and navigation
-- [Japan WHV Travel plan](./internal/travel-plan/README.md)
+- [Japan WHV Travel plan](./travel-plan/index.md)
 ## Documentation basis
 TBD
 ## Revisions
