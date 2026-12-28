@@ -21,6 +21,7 @@ Once in Narita, I will take the *Keisei Skyliner* direct from Narita airport to 
 | Frankfurt Hotel           | ¥25,000 (€160)        |
 | Frankfurt - Narita ticket | ¥187,500 (€1,171.47)¹ |
 | Keisei Skyliner ticket    | ¥2,740                |
+
 *1. Purchased on 2026/10/31*
 ## 01-II. Settling Down
 Once in Ueno, I will spend three nights between **October 20** and **October 23** in [Hotel Paul House](https://www.paul-house.com) to settle down in the Japanese lifestyle. This will allow me to accommodate to the time difference and work on my first administrative tasks.
@@ -84,9 +85,9 @@ As these will be my first months in Japan, I want to take the time to establish 
 | Daily Transportation                      | ¥37,500      |
 | Miscellaneous (cafés, phone plan, etc...) | ¥37,500      |
 | **Estimated Total**                       | **¥510,000** |
-This equates to roughly **¥270,000** monthly, or a ==🟢+¥20,000== surplus.
+This equates to roughly **¥270,000** monthly, or a *¥20,000* surplus.
 ### Work Recap
-Over the first chapter, I expect around 180 hours of work to be performed over six weeks, or a ==🟢+30 hours== surplus.
+Over the first chapter, I expect around 180 hours of work to be performed over six weeks, or a 30 hours surplus.
 ## Open Questions
 ### 01-I. Getting to Japan
 - [ ] Settle the Strasbourg -> Frankfurt itinerary
